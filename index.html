@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidebar Split Layout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Left Sidebar: Spans top to bottom, filling the left half of the page layout -->
+    <aside class="sidebar">
+        
+        <a href="#" class="sidebar-branding-link">
+            <div class="sidebar-branding">
+                <div class="logo-box">🌐</div>
+                <span class="site-name">AlphaCorp</span>
+            </div>
+        </a>
+
+        <ul class="sidebar-menu">
+            <li class="menu-category">Dashboard</li>
+            <li><a href="#" class="active">Overview</a></li>
+            <li><a href="#">Analytics</a></li>
+            <li class="menu-category">Management</li>
+            <li><a href="#">Projects</a></li>
+            <li><a href="#">Team Tasks</a></li>
+            <li><a href="#">System Settings</a></li>
+        </ul>
+    </aside>
+
+    <!-- Right Window Workspace Container -->
+    <div class="main-workspace">
+        
+        <!-- Top Navigation Header -->
+        <header class="navbar">
+            <nav class="nav-links">
+                <a href="#" class="nav-item">Home</a>
+                <div class="dropdown">
+                    <a href="#" class="nav-item dropbtn">Services <span class="arrow">▼</span></a>
+                    <div class="dropdown-content">
+                        <a href="#">Consultation</a>
+                        <a href="#">Others</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Dynamic Content Body -->
+        <main class="content-body">
+            
+            <!-- Top Layout Section: Text and Interaction area -->
+            <section class="top-section">
+                <div class="text-block">
+                    <h1 id="title">Welcome to Your Workspace</h1>
+                    <p>This refined presentation splits your layout into a fixed left-side navigational utility panel and a multi-tiered right content column. Click the dynamic status button below to check your integration script routing status instantly.</p>
+                    <button id="action-btn">Check Status</button>
+                </div>
+            </section>
+
+            <!-- Lower Layout Section: Gallery card boxes grid -->
+            <section class="lower-section">
+                <div class="image-grid">
+                    <div class="img-card">
+                        <div class="media-placeholder">Image Slot 1</div>
+                        <div class="card-info">
+                            <h3>Consultation Details</h3>
+                            <p>Overview of primary client strategy pipelines.</p>
+                        </div>
+                    </div>
+                    <div class="img-card">
+                        <div class="media-placeholder">Image Slot 2</div>
+                        <div class="card-info">
+                            <h3>Resource Analytics</h3>
+                            <p>System operational logs and metrics charts.</p>
+                        </div>
+                    </div>
+                    <div class="img-card">
+                        <div class="media-placeholder">Image Slot 3</div>
+                        <div class="card-info">
+                            <h3>Alternative Systems</h3>
+                            <p>Secondary support systems and configurations.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Bottom Page Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <p>&copy; 2026 AlphaCorp. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Home</a>
+                    <a href="#">Services</a>
+                    <a href="#">About</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
